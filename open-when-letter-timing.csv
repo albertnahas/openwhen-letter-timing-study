@@ -3,7 +3,7 @@ totals,date_locked_letters,,6661,letters
 totals,local_time_known,,53.1,percent of date-locked letters
 midnight,set_for_midnight,,36.8,percent of date-locked letters with local time known
 midnight,set_for_midnight_self_chosen,,42.1,percent of letters whose time the sender set
-midnight,set_for_midnight_before_prefills,,40.2,percent of letters sealed before 2026-10-04
+midnight,set_for_midnight_before_prefills,,40.3,percent of letters sealed before 2026-10-04T15:16 UTC
 times,opening_time,Midnight (00:00),42.1,percent of letters whose time the sender set
 times,opening_time,Noon (12:00),4.1,percent of letters whose time the sender set
 times,opening_time,One minute to midnight (23:59),2.4,percent of letters whose time the sender set
@@ -15,12 +15,12 @@ lead_time,lead_midnight,1 week to 1 month,11.5,percent of midnight-set letters
 lead_time,lead_midnight,Over a month,8.1,percent of midnight-set letters
 lead_time,lead_other,Within a day,68.5,percent of other-set letters
 lead_time,lead_other,1 to 7 days,16,percent of other-set letters
-lead_time,lead_other,1 week to 1 month,8.1,percent of other-set letters
+lead_time,lead_other,1 week to 1 month,8.2,percent of other-set letters
 lead_time,lead_other,Over a month,7.4,percent of other-set letters
 opens,opened_midnight,,73.2,percent of 898 midnight-set letters
 opens,median_minutes_after_unlock_midnight,,12.9,minutes
 opens,opened_within_5_minutes_midnight,,37.3,percent of opened letters
-opens,opened_other,,63.2,percent of 1191 other-set letters
+opens,opened_other,,63.2,percent of 1192 other-set letters
 opens,median_minutes_after_unlock_other,,16.5,minutes
 opens,opened_within_5_minutes_other,,36.8,percent of opened letters
 weekdays,opening_weekday,Monday,13.2,percent of date-locked letters with local time known

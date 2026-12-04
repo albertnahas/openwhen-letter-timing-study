@@ -13,12 +13,12 @@
     "share": 36.8,
     "ofChosen": 42.1,
     "beforePrefills": {
-      "letters": 1563,
-      "share": 40.2
+      "letters": 1580,
+      "share": 40.3
     }
   },
   "times": {
-    "chosen": 3091,
+    "chosen": 3092,
     "top": [
       {
         "label": "Midnight (00:00)",
@@ -77,7 +77,7 @@
       },
       {
         "label": "1 week to 1 month",
-        "share": 8.1
+        "share": 8.2
       },
       {
         "label": "Over a month",
@@ -95,7 +95,7 @@
       "withinFiveMinutes": 37.3
     },
     "other": {
-      "letters": 1191,
+      "letters": 1192,
       "opened": 63.2,
       "medianMinutes": 16.5,
       "withinFiveMinutes": 36.8

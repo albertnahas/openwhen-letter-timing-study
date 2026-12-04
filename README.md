@@ -14,7 +14,7 @@ Author: Albert Nahas, OpenWhen. Licence: CC BY 4.0. A written summary with chart
 - Metadata only. No letter text, title or guardian question was read. Every published figure covers at least 50 letters.
 - A date-locked letter is one whose sender set a date and time before which it cannot be opened (6,661 letters).
 - We store no time zone. A letter's unlock time is read in the time zone of the country its sender first arrived from, only for the 28 countries that have a single time zone (daylight saving applied). That covers 3,540 letters, 53.1% of date-locked letters. Countries with several zones (the United States, Indonesia, Australia, Brazil, Canada, Mexico and others) are left out.
-- Since 2026-10-04 the composer fills in "tomorrow at 9:00" when a sender turns the date lock on. Letters left at that time are counted as not chosen by the sender and are left out of the time-of-day, lead-time and opening figures. Before that date, and before two links that prefill a time (from 2026-11-01), 40.2% of 1,563 letters were set for midnight.
+- Since 2026-10-04T15:16 UTC the composer fills in "tomorrow at 9:00" when a sender turns the date lock on. Letters left at that time are counted as not chosen by the sender and are left out of the time-of-day, lead-time and opening figures. Before that date, and before two links that prefill a time (from 2026-11-01), 40.3% of 1,580 letters were set for midnight.
 - An open is the first time a letter is revealed in a browser other than the one it was written in. Opening figures cover letters sealed from 2026-09-05 that unlocked by 2026-11-26, so each had at least a week.
 
 ## Cite
