@@ -1,0 +1,139 @@
+{
+  "asOf": "2026-12-04",
+  "k": 50,
+  "firstLetter": "2026-04-07",
+  "locked": 6661,
+  "zoned": {
+    "letters": 3540,
+    "coverage": 53.1,
+    "countries": 28
+  },
+  "midnight": {
+    "letters": 1302,
+    "share": 36.8,
+    "ofChosen": 42.1,
+    "beforePrefills": {
+      "letters": 1563,
+      "share": 40.2
+    }
+  },
+  "times": {
+    "chosen": 3091,
+    "top": [
+      {
+        "label": "Midnight (00:00)",
+        "time": "00:00",
+        "share": 42.1
+      },
+      {
+        "label": "Noon (12:00)",
+        "time": "12:00",
+        "share": 4.1
+      },
+      {
+        "label": "One minute to midnight (23:59)",
+        "time": "23:59",
+        "share": 2.4
+      },
+      {
+        "label": "One minute past midnight (00:01)",
+        "time": "00:01",
+        "share": 2
+      },
+      {
+        "label": "Any other time",
+        "time": null,
+        "share": 49.4
+      }
+    ]
+  },
+  "leads": {
+    "midnight": [
+      {
+        "label": "Within a day",
+        "share": 60.7
+      },
+      {
+        "label": "1 to 7 days",
+        "share": 19.7
+      },
+      {
+        "label": "1 week to 1 month",
+        "share": 11.5
+      },
+      {
+        "label": "Over a month",
+        "share": 8.1
+      }
+    ],
+    "other": [
+      {
+        "label": "Within a day",
+        "share": 68.5
+      },
+      {
+        "label": "1 to 7 days",
+        "share": 16
+      },
+      {
+        "label": "1 week to 1 month",
+        "share": 8.1
+      },
+      {
+        "label": "Over a month",
+        "share": 7.4
+      }
+    ]
+  },
+  "opens": {
+    "from": "2026-09-05",
+    "to": "2026-11-26",
+    "midnight": {
+      "letters": 898,
+      "opened": 73.2,
+      "medianMinutes": 12.9,
+      "withinFiveMinutes": 37.3
+    },
+    "other": {
+      "letters": 1191,
+      "opened": 63.2,
+      "medianMinutes": 16.5,
+      "withinFiveMinutes": 36.8
+    }
+  },
+  "weekdays": [
+    {
+      "label": "Monday",
+      "share": 13.2
+    },
+    {
+      "label": "Tuesday",
+      "share": 13.6
+    },
+    {
+      "label": "Wednesday",
+      "share": 13.7
+    },
+    {
+      "label": "Thursday",
+      "share": 14.7
+    },
+    {
+      "label": "Friday",
+      "share": 14.4
+    },
+    {
+      "label": "Saturday",
+      "share": 17.1
+    },
+    {
+      "label": "Sunday",
+      "share": 13.3
+    }
+  ],
+  "holidays": {
+    "from": "2026-12-24",
+    "to": "2027-01-01",
+    "letters": 92
+  }
+}

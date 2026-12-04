@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "When Open When letters are set to open: aggregate timing of 6,661 date-locked digital letters"
+authors:
+  - family-names: Nahas
+    given-names: Albert
+    affiliation: OpenWhen
+version: "2026-12-04"
+date-released: 2026-12-04
+license: CC-BY-4.0
+url: "https://www.openwhen.cards/open-when-letters-timing-study"
+repository-code: "https://github.com/albertnahas/openwhen-letter-timing-study"
+keywords:
+  - open when letters
+  - time capsule
+  - scheduled messages
+  - digital letters
+  - midnight
