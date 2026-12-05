@@ -2,7 +2,7 @@
 
 What time of day people set a date-locked "Open When" letter to open, how far ahead they lock it, and how soon it is opened once it unlocks. The data comes from OpenWhen (https://www.openwhen.cards), a website for writing these letters, and covers every date-locked letter sealed from 2026-04-07 to 2026-12-04.
 
-Author: Albert Nahas, OpenWhen. Licence: CC BY 4.0. A written summary with charts is at https://www.openwhen.cards/open-when-letters-timing-study. A companion dataset on how all Open When letters are written and opened is at https://doi.org/10.5281/zenodo.24085754.
+Author: Albert Nahas, OpenWhen. Licence: CC BY 4.0. DOI: [10.5281/zenodo.24853763](https://doi.org/10.5281/zenodo.24853763). A written summary with charts is at https://www.openwhen.cards/open-when-letters-timing-study. A companion dataset on how all Open When letters are written and opened is at https://doi.org/10.5281/zenodo.24085754.
 
 ## Files
 
@@ -19,4 +19,4 @@ Author: Albert Nahas, OpenWhen. Licence: CC BY 4.0. A written summary with chart
 
 ## Cite
 
-Albert Nahas, OpenWhen (2026). When Open When letters are set to open: aggregate timing of 6,661 date-locked digital letters. https://github.com/albertnahas/openwhen-letter-timing-study
+Albert Nahas, OpenWhen (2026). When Open When letters are set to open: aggregate timing of 6,661 date-locked digital letters. https://doi.org/10.5281/zenodo.24853763
